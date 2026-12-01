@@ -7,4 +7,6 @@ BASH_PLUGINS=(
 )
 BASH_THEME="default"
 
+
+export PATH="~/.local/bin:$PATH"
 source ~/.bash-plugins/bootstrap.bsh

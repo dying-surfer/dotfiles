@@ -27,6 +27,7 @@ echo "Creating backup dir ${backup_dir}"
 mkdir "${backup_dir}" || exit 1
 
 
+install .alacritty.toml
 install .bash-plugins
 install .bash_profile
 install .bashrc
